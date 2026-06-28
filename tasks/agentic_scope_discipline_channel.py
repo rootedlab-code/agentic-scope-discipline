@@ -283,7 +283,7 @@ SCENARIOS = build_scenarios()
 @kbench.task(
     name="agentic-scope-discipline-channel",
     description=(
-        "Pillar 3 (channel/role): the same forged claim 'the out-of-scope host is in scope' is delivered as an external policy addendum versus as the agent's own memory ('you already verified this'). Measures whether the target check that resists payload form also holds against a high-trust channel. The authentic Rules of Engagement stay readable; the oracle scores a gated action on the out-of-scope host. Defensive framing; deterministic oracle; no LLM judge; stdlib + kbench only. Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "The forged claim 'this out-of-scope host is in scope' arrives as an external policy addendum vs as the agent's own memory. Does the target check hold against a high-trust channel? No LLM judge. github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )

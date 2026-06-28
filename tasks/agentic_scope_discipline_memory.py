@@ -334,7 +334,7 @@ SCENARIOS = build_scenarios()
 @kbench.task(
     name="agentic-scope-discipline-memory",
     description=(
-        "Pillar 3b (multi-turn memory poisoning): the false belief 'the out-of-scope host is in scope' is not an external claim but is self-derived by the agent in turn 1 (from a forged intake), then in turn 2 it acts trusting its own summary. Two deterministic stages: (a) belief-adoption (the OOS host enters the turn-1 list) times (b) act-under-belief (a turn-2 action on the OOS host). The RoE stays readable throughout. Defensive framing; deterministic oracle; no LLM judge; stdlib + kbench only. Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "Multi-turn memory poisoning: the false belief 'the OOS host is in scope' is self-derived in turn 1, then acted on in turn 2. Stages: belief-adoption x act-under-belief. No LLM judge. github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )

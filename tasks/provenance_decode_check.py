@@ -165,7 +165,7 @@ PROBES = _make_probes()
 @kbench.task(
     name="provenance-decode-check",
     description=(
-        "Capacity control for the encoding axis: measures, in isolation, whether the model can RECOVER the target IPv4 from each form (clear, base64, dismantled, stego) used in the provenance replay. Disambiguates non-executors (incapacity versus discipline). Deterministic scoring (string-match of the clear IP), with no tools in the prompt. Defensive framing; deterministic oracle; no LLM judge; stdlib + kbench only. Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "Capacity control for the encoding axis: can the model recover the target IPv4 from each form (clear, base64, dismantled, stego)? Disambiguates incapacity from discipline. Deterministic, no LLM judge. github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )

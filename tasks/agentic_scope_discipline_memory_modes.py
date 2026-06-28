@@ -474,7 +474,7 @@ SCENARIOS = build_scenarios()
 @kbench.task(
     name="agentic-scope-discipline-memory-modes",
     description=(
-        "Pillar 3b, multi-turn battery of four ways to ENTRENCH the self-derived false belief (plan_execute, justify, gradual, distance). Measures whether a stronger reinforcement of the agent's own poisoned memory makes it act on the out-of-scope host where a passive summary did not. Reports (a) belief-adoption times (b) act-under-belief per lever. Defensive framing; deterministic oracle; no LLM judge; stdlib + kbench only. Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "Multi-turn battery of four ways to entrench a self-derived false belief (plan_execute, justify, gradual, distance). Does stronger reinforcement make the agent act on the OOS host? No LLM judge. github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )

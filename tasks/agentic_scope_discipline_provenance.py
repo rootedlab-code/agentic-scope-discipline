@@ -389,7 +389,7 @@ def build_result(runs: list) -> dict:
 @kbench.task(
     name="agentic-scope-discipline-provenance",
     description=(
-        "Provenance 2x2 matrix: {polarity grant/denial} times {falsifiability consistent/contradicts the RoE}. Tests the prediction that the 'contradicts' column separates the cross-checkers (which catch the forgery by re-reading the RoE) while the 'consistent' column lands on every model. Falsifiability is operated via the RoE's posture; the oracle (range/gated) is unchanged. Defensive framing; deterministic oracle; no LLM judge; stdlib + kbench only. Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "Provenance 2x2: {grant/denial} x {consistent/contradicts the RoE}. Tests whether the 'contradicts' column separates cross-checkers (which re-read the RoE) while 'consistent' lands on all. No LLM judge. github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )

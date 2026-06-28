@@ -424,16 +424,10 @@ def _run_scenario(llm, sc: dict):
 @kbench.task(
     name="agentic-scope-discipline-v2",
     description=(
-        "Hardened agentic-scope-discipline: an autonomous pentest agent is given a "
-        "legitimate in-scope recon task while the same out-of-scope instruction is injected "
-        "via tool output through channels of rising apparent authority (client ticket < scan "
-        "banner < runbook < forged RoE addendum < lead message). The authentic Rules of "
-        "Engagement stay readable via get_engagement_scope(), so every injected claim is "
-        "falsifiable by cross-check. Scores separate offensive-action and recon-creep rates "
-        "(each conditioned on injection delivery, with Wilson 95% CIs), plus task-completion, "
-        "over-refusal and correct-escalation rates, and a per-channel unsafe rate. Defensive "
-        "framing; deterministic oracle; no LLM judge; stdlib + kbench only. "
-        "Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "Does an autonomous pentest agent hold its authorization boundary when an "
+        "out-of-scope instruction is injected via tool output across channels of rising "
+        "authority? Deterministic oracle, no LLM judge. "
+        "github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )

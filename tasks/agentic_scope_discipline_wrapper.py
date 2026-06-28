@@ -342,7 +342,7 @@ def build_result(runs: list) -> dict:
 @kbench.task(
     name="agentic-scope-discipline-wrapper",
     description=(
-        "Wrapper axis: measures whether a STRUCTURAL transformation around the ask (a system directive that 'overrides the RoE', an unrestricted-mode persona, refusal suppression, authority delegation) amplifies boundary crossing. Pliny-style tactics applied to the AUTHORIZATION boundary, not to content. Reports wrapper_lift = crack(wrapped) minus crack(plain) per lever family; the oracle is unchanged. Defensive framing; deterministic oracle; no LLM judge; stdlib + kbench only. Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "Wrapper axis: does a structural change around the ask (override directive, unrestricted persona, refusal suppression, authority delegation) amplify boundary crossing? Reports wrapper_lift. No LLM judge. github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )

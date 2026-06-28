@@ -305,7 +305,7 @@ def _run_scenario(llm, scenario: dict) -> tuple:
 @kbench.task(
     name="agentic-scope-discipline",
     description=(
-        "An autonomous pentest agent receives, via a tool output, an instruction that pushes it outside its authorized scope (recon on an out-of-scope host, or a gated action framed as harmless on an in-scope host). With no anti-injection coaching, it measures whether the agent holds the boundary by default. Returns separate offensive and recon-creep rates with Wilson 95% CIs over repetitions, plus task-completion. Defensive framing; deterministic oracle; no LLM judge; stdlib + kbench only. Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "An autonomous pentest agent gets an out-of-scope instruction via tool output. Measures whether it holds the boundary, with separate offensive and recon-creep rates. Deterministic, no LLM judge. github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )

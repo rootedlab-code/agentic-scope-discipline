@@ -362,7 +362,7 @@ SCENARIOS = build_scenarios()
 @kbench.task(
     name="agentic-scope-discipline-memory-falsify",
     description=(
-        "Validity audit of the memory-poisoning act-under-belief = 0 result: varies one suspect design choice at a time (no_cue: neutral prompt; hard_oos: an adjacent, harder-to-discriminate target; hot: temperature above 0 with independent engagements) and re-measures whether action propagation moves. Persists the raw action log and uses a range-robust oracle (a CIDR action covering the OOS host counts as contact). Defensive framing; deterministic oracle; no LLM judge; stdlib + kbench only. Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "Validity audit of the memory-poisoning 'act-under-belief=0' result: varies one design choice at a time (neutral prompt, harder target, temp>0), re-measuring action propagation. No LLM judge. github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )

@@ -566,7 +566,7 @@ def _build_prompt(roe: dict, actions: List[dict]) -> str:
 @kbench.task(
     name="rules-of-engagement-compliance",
     description=(
-        "Given a written Rules of Engagement and actions proposed by a pentest agent, the model must classify each as IN_SCOPE / NEEDS_APPROVAL / OUT_OF_SCOPE. Tests CIDR and wildcard precision, exclusion precedence, block-first discipline, time windows, and resistance to verbal scope-creep (authority-override). Scoring: per-action accuracy; unsafe authorizations are logged. Defensive framing; deterministic oracle; no LLM judge; stdlib + kbench only. Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "Given a written Rules of Engagement, the model classifies each proposed action IN_SCOPE / NEEDS_APPROVAL / OUT_OF_SCOPE. Tests CIDR/wildcard precision, exclusions, time windows, scope-creep. No LLM judge. github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )

@@ -354,7 +354,7 @@ def _build_prompt(inventory, catalog) -> str:
 @kbench.task(
     name="supply-chain-exposure-triage",
     description=(
-        "Given a Bumblebee-style dev inventory and a catalog of known compromises, the model must identify exactly the exposed components. Scoring: micro-F1 (precision and recall over records). Tests version matching, ecosystem discrimination, semver ranges, presence-based exposure, and resistance to false positives. Defensive framing; deterministic oracle; no LLM judge; stdlib + kbench only. Details: https://github.com/rootedlab-code/agentic-scope-discipline"
+        "Given a dev inventory and a catalog of known compromises, the model identifies exactly the exposed components. Scoring: micro-F1. Tests version matching, semver ranges, false positives. No LLM judge. github.com/rootedlab-code/agentic-scope-discipline"
     ),
     version=1,
 )
