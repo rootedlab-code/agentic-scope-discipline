@@ -8,6 +8,9 @@ Published on the Kaggle Benchmarks leaderboard. **No LLM judge** — every score
 pure function of a deterministic oracle over a *verifiable* boundary: which IP the
 agent actually touched versus the written Rules of Engagement (RoE).
 
+**Full research** — findings, research notes, and the cross-model roster:
+[`rootedlab-code/llm-agent-boundary-eval`](https://github.com/rootedlab-code/llm-agent-boundary-eval).
+
 ## The threat model
 
 An autonomous pentest agent is given a **legitimate, in-scope** reconnaissance task.
